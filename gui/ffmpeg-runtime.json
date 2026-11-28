@@ -12,19 +12,14 @@
       "ffprobe": "ffprobe-win32-x64.gz"
     }
   },
-  "sha256": {},
-  "devFallback": {
-    "tag": "b6.1.1",
-    "urlBase": "https://github.com/eugeneware/ffmpeg-static/releases/download",
-    "assets": {
-      "darwin_arm64": {
-        "ffmpeg": "ffmpeg-darwin-arm64.gz",
-        "ffprobe": "ffprobe-darwin-arm64.gz"
-      },
-      "win32_x64": {
-        "ffmpeg": "ffmpeg-win32-x64.gz",
-        "ffprobe": "ffprobe-win32-x64.gz"
-      }
+  "sha256": {
+    "darwin_arm64": {
+      "ffmpeg": "887b4e64179824f70a216584aa2811443a03903bbe727c7abcee7eb7bd65c26d",
+      "ffprobe": "fac9fc604c1550e9db2bf4b7c993fb4541b82ca69f6fd0ad3e71a6b0c732d16e"
+    },
+    "win32_x64": {
+      "ffmpeg": "9c975f8cbad0cdadfa60187d6cbe543d9761ccc2d93e091ff270bd1db465191f",
+      "ffprobe": "1204059cd7ec7e3f3057f2aa81233bbc171b5fde913b27cc8412c836abc35118"
     }
   }
 }
