@@ -1,0 +1,61 @@
+{
+  "presetFormatVersion": 1,
+  "savedAt": "2026-11-01T04:33:06.252Z",
+  "nodes": [
+    {
+      "id": "input-1",
+      "type": "inputNode",
+      "position": {
+        "x": 0,
+        "y": 120
+      },
+      "data": {
+        "filePath": "{{sample}}"
+      },
+      "deletable": false
+    },
+    {
+      "id": "effect-1-1",
+      "type": "effectNode",
+      "position": {
+        "x": 380,
+        "y": 60
+      },
+      "data": {
+        "program": "fever",
+        "args": {}
+      }
+    },
+    {
+      "id": "output-1",
+      "type": "outputNode",
+      "position": {
+        "x": 900,
+        "y": 120
+      },
+      "data": {
+        "filePath": "{{outputs}}/fever.mp4",
+        "format": "mp4"
+      },
+      "deletable": false
+    }
+  ],
+  "edges": [
+    {
+      "id": "xy-edge__input-1-effect-1-1",
+      "source": "input-1",
+      "target": "effect-1-1",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    },
+    {
+      "id": "xy-edge__effect-1-1-output-1",
+      "source": "effect-1-1",
+      "target": "output-1",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    }
+  ]
+}

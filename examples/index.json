@@ -1,0 +1,1225 @@
+{
+  "sample": "sample.mp4",
+  "clips": [
+    "sample.mp4",
+    "sample2.mp4",
+    "sample3.mp4"
+  ],
+  "examples": [
+    {
+      "id": "bad_animation",
+      "name": "Bad Animation",
+      "description": "Broken-pulldown judder — wrong telecine timing makes frames stutter and comb",
+      "category": "Glitch & Corruption",
+      "file": "presets/bad_animation.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "bad_contrast",
+      "name": "Bad Contrast",
+      "description": "Harsh blend-mode contrast corruption (hard-mix, vivid-light, exclusion)",
+      "category": "Glitch & Corruption",
+      "file": "presets/bad_contrast.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "digital_boss",
+      "name": "Digital Boss",
+      "description": "Hue/saturation shift plus extreme frame-difference amplification — a busted, blown-out digital look",
+      "category": "Glitch & Corruption",
+      "file": "presets/digital_boss.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "xrgb",
+      "name": "XRGB",
+      "description": "Stacked red/green/blue channel displacements — heavy RGB tearing",
+      "category": "Glitch & Corruption",
+      "file": "presets/xrgb.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "crossmosh",
+      "name": "Crossmosh",
+      "description": "Real datamosh: decoder state corruption between two clips",
+      "category": "Glitch & Corruption",
+      "file": "presets/crossmosh.vbpreset.json",
+      "clips": 2,
+      "steps": 1
+    },
+    {
+      "id": "pixel_sort",
+      "name": "Pixel Sort",
+      "description": "Glitch-art pixel sorting — bright pixels smear into sorted streaks",
+      "category": "Glitch & Corruption",
+      "file": "presets/pixel_sort.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "vhs_tracking",
+      "name": "VHS Tracking Error",
+      "description": "Horizontal tracking-jitter wobble plus chroma bleed, like a worn VHS tape",
+      "category": "Glitch & Corruption",
+      "file": "presets/vhs_tracking.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "chromatic_pulse",
+      "name": "Chromatic Pulse",
+      "description": "Animated chromatic aberration that pulses over time",
+      "category": "Glitch & Corruption",
+      "file": "presets/chromatic_pulse.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "deep_fry",
+      "name": "Deep Fry",
+      "description": "Blown-out saturation/contrast, oversharpened, deep-fried meme look",
+      "category": "Glitch & Corruption",
+      "file": "presets/deep_fry.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "twociz",
+      "name": "Twociz",
+      "description": "Extreme frame-difference amplification with a blue chroma-key knockout",
+      "category": "Glitch & Corruption",
+      "file": "presets/twociz.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "twociz_pro",
+      "name": "Twociz Pro",
+      "description": "Frame-difference amplification and blue chroma-key knockout, with controls",
+      "category": "Glitch & Corruption",
+      "file": "presets/twociz_pro.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "splitting",
+      "name": "Splitting",
+      "description": "Shuffles vertical pixel slices and blends them with the original — damaged-tape tearing",
+      "category": "Glitch & Corruption",
+      "file": "presets/splitting.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "splitting_pro",
+      "name": "Splitting Pro",
+      "description": "Pixel-slice shuffling with direction (vertical/horizontal/block) and slice-size controls",
+      "category": "Glitch & Corruption",
+      "file": "presets/splitting_pro.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "slight_smear",
+      "name": "Slight Smear",
+      "description": "Small red/green/blue channel offsets with wrapped edges — a subtle colour smear",
+      "category": "Glitch & Corruption",
+      "file": "presets/slight_smear.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "blur_pix",
+      "name": "Blur Pix",
+      "description": "Pixelization with frame lag/mixing and chroma shift — smeared blocky blur",
+      "category": "Glitch & Corruption",
+      "file": "presets/blur_pix.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "warp",
+      "name": "Warp",
+      "description": "Swirl, bulge, pinch, ripple, kaleidoscope and mirror distortions, optionally animated",
+      "category": "Glitch & Corruption",
+      "file": "presets/warp.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "flow_warp",
+      "name": "Flow Warp",
+      "description": "Optical-flow smear/push — pixels drag along motion like a datamosh melt — or a color flow view",
+      "category": "Glitch & Corruption",
+      "file": "presets/flow_warp.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "glitch_tear",
+      "name": "Glitch Tear",
+      "description": "RGB channel split plus horizontal tears and scanline dimming, re-rolled every frame",
+      "category": "Glitch & Corruption",
+      "file": "presets/glitch_tear.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "weak_signal",
+      "name": "Weak Signal",
+      "description": "Edge-of-reception transmission: skew, colour misregistration, noise, streaks and bursts of static",
+      "category": "Glitch & Corruption",
+      "file": "presets/weak_signal.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "vhs_camcorder",
+      "name": "VHS Camcorder",
+      "description": "Home-video camcorder look: soft chroma, tape noise, a rolling tracking band and the on-screen PLAY / date stamp",
+      "category": "Glitch & Corruption",
+      "file": "presets/vhs_camcorder.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "crt_monitor",
+      "name": "CRT Monitor",
+      "description": "Old TV tube: curved glass, scanlines, RGB shadow mask, glow and a dark vignette",
+      "category": "Glitch & Corruption",
+      "file": "presets/crt_monitor.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "ghostee",
+      "name": "Ghostee",
+      "description": "Frame-difference amplification with colour balance — moving edges glow and ghost",
+      "category": "Trails & Echoes",
+      "file": "presets/ghostee.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "lsd_feedback",
+      "name": "LSD Feedback",
+      "description": "Weighted multi-frame blend (including negative weights) — trippy feedback trails",
+      "category": "Trails & Echoes",
+      "file": "presets/lsd_feedback.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "lsd_feedback_pro",
+      "name": "LSD Feedback Pro",
+      "description": "Multi-frame feedback blend with a configurable frame count",
+      "category": "Trails & Echoes",
+      "file": "presets/lsd_feedback_pro.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "double_cup",
+      "name": "Double Cup",
+      "description": "Heavy median smear blended with a weighted multi-frame mix — sludgy double image",
+      "category": "Trails & Echoes",
+      "file": "presets/double_cup.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "mirror_delay",
+      "name": "Mirror Delay",
+      "description": "A mirrored copy blended with a weighted multi-frame delay mix",
+      "category": "Trails & Echoes",
+      "file": "presets/mirror_delay.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "fever",
+      "name": "Fever",
+      "description": "Channel-plane shuffling with a frame-difference boost — feverish dream look",
+      "category": "Trails & Echoes",
+      "file": "presets/fever.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "t1000",
+      "name": "T-1000",
+      "description": "Temporal median smoothing with RGB offsets — liquid-mercury shimmer on motion",
+      "category": "Trails & Echoes",
+      "file": "presets/t1000.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "smudge",
+      "name": "Smudge",
+      "description": "Temporal median — moving subjects smear and melt into the background",
+      "category": "Trails & Echoes",
+      "file": "presets/smudge.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "repainting",
+      "name": "Repainting",
+      "description": "Median repaint blended with a multi-frame mix — painterly, smeared motion",
+      "category": "Trails & Echoes",
+      "file": "presets/repainting.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "long_exposure",
+      "name": "Long Exposure",
+      "description": "A slowly fading average of past frames — moving things smear into ghostly trails",
+      "category": "Trails & Echoes",
+      "file": "presets/long_exposure.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "rgb_time_split",
+      "name": "RGB Time Split",
+      "description": "Red channel is now, green and blue lag behind — motion leaves rainbow fringes",
+      "category": "Trails & Echoes",
+      "file": "presets/rgb_time_split.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "feedback_loop",
+      "name": "Feedback Loop",
+      "description": "Video feedback: the output is fed back zoomed, rotated, shifted and hue-shifted each frame so the picture spirals into itself",
+      "category": "Trails & Echoes",
+      "file": "presets/feedback_loop.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "key_feedback",
+      "name": "Key Feedback",
+      "description": "Video feedback with two keys — a luma/color Insert key picks what enters the loop, a Feedback key picks what survives each pass — plus zoom, rotate, shift and hue shift",
+      "category": "Trails & Echoes",
+      "file": "presets/key_feedback.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "speed",
+      "name": "Speed",
+      "description": "Change playback speed from ultra slow-motion (0.05×) to time-lapse (100×) — audio keeps its pitch, or mute it; optional smooth slow-motion",
+      "category": "Time & Motion",
+      "file": "presets/speed.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "reverse",
+      "name": "Reverse",
+      "description": "Reverse the video",
+      "category": "Time & Motion",
+      "file": "presets/reverse.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "boomerang",
+      "name": "Boomerang",
+      "description": "Forward-then-reverse ping-pong loop",
+      "category": "Time & Motion",
+      "file": "presets/boomerang.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "time_ramp",
+      "name": "Time Ramp",
+      "description": "Variable speed ramp within one clip (e.g. slow-mo into a speed-up), unlike the flat Speed effect",
+      "category": "Time & Motion",
+      "file": "presets/time_ramp.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "freeze_punch",
+      "name": "Freeze Punch",
+      "description": "Freezes on detected audio peaks then resumes — a punchy freeze-frame emphasis edit",
+      "category": "Time & Motion",
+      "file": "presets/freeze_punch.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "strobe_cut",
+      "name": "Strobe Cut",
+      "description": "Periodic flash/strobe brightness spikes at a configurable interval",
+      "category": "Time & Motion",
+      "file": "presets/strobe_cut.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "stutter_pro",
+      "name": "Stutter Pro",
+      "description": "Replaces frames with random picks from the last N frames",
+      "category": "Time & Motion",
+      "file": "presets/stutter_pro.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "nostalgic_stutter",
+      "name": "Nostalgic Stutter",
+      "description": "Random-frame stutter with chroma shift and multi-frame mixing, like a corrupted file",
+      "category": "Time & Motion",
+      "file": "presets/nostalgic_stutter.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "overexposed_stutter",
+      "name": "Overexposed Stutter",
+      "description": "Hard blend modes with random-frame repeats and lag — blown-out corrupted stutter",
+      "category": "Time & Motion",
+      "file": "presets/overexposed_stutter.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "looper_pro",
+      "name": "Looper Pro",
+      "description": "Repeats a chosen segment (start frame + length) a set number of times",
+      "category": "Time & Motion",
+      "file": "presets/looper_pro.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "frame_interpolate",
+      "name": "Frame Interpolate",
+      "description": "Paints in-between frames: smoother motion (30→60 fps) or smooth slow motion. Slow on long clips",
+      "category": "Time & Motion",
+      "file": "presets/frame_interpolate.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "scrolling_pro",
+      "name": "Scrolling Pro",
+      "description": "Scroll the picture horizontally and/or vertically at a set speed",
+      "category": "Time & Motion",
+      "file": "presets/scrolling_pro.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "broken_scroll",
+      "name": "Broken Scroll",
+      "description": "Amplified frame differences plus a slow vertical scroll — rolling broken-tracking look",
+      "category": "Time & Motion",
+      "file": "presets/broken_scroll.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "slit_scan",
+      "name": "Slit-Scan",
+      "description": "Different parts of the frame show different moments in time — rows, rings, columns or waves of delay",
+      "category": "Time & Motion",
+      "file": "presets/slit_scan.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "tunnel",
+      "name": "Tunnel",
+      "description": "The picture wrapped around the inside of a tunnel you fly down",
+      "category": "Time & Motion",
+      "file": "presets/tunnel.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "little_planet",
+      "name": "Little Planet",
+      "description": "Polar-coordinate 'tiny planet' — the bottom of the picture becomes a small round world with sky all around",
+      "category": "Time & Motion",
+      "file": "presets/little_planet.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "strobe_hold",
+      "name": "Strobe Hold",
+      "description": "Stroboscope: hold each picture for N frames (stuttering low-frame-rate look), with optional blink color and random holds",
+      "category": "Time & Motion",
+      "file": "presets/strobe_hold.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "freeze_frame",
+      "name": "Freeze Frame",
+      "description": "Freeze the picture at a chosen moment — hold in place (same length) or insert the still (longer clip, silence under it)",
+      "category": "Time & Motion",
+      "file": "presets/freeze_frame.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "gamma_fix",
+      "name": "Gamma Fix",
+      "description": "Adjust gamma, brightness, contrast, and saturation",
+      "category": "Color & Look",
+      "file": "presets/gamma_fix.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "lut_apply",
+      "name": "LUT Apply",
+      "description": "Apply a 3D LUT (.cube / .3dl) with optional colour adjustments",
+      "category": "Color & Look",
+      "file": "presets/lut_apply.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "duotone",
+      "name": "Duotone",
+      "description": "Maps luminance to a 2-color gradient — a stylized-poster look",
+      "category": "Color & Look",
+      "file": "presets/duotone.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "night_vision",
+      "name": "Night Vision",
+      "description": "Green-phosphor night-vision-goggle look with grain and vignette",
+      "category": "Color & Look",
+      "file": "presets/night_vision.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "old_film_damage",
+      "name": "Old Film Damage",
+      "description": "Vintage film-print scratches, dust, flicker, and gate-weave",
+      "category": "Color & Look",
+      "file": "presets/old_film_damage.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "halftone",
+      "name": "Halftone",
+      "description": "Newsprint-style halftone dot pattern, dot size driven by brightness",
+      "category": "Color & Look",
+      "file": "presets/halftone.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "steel_wash",
+      "name": "Steel Wash",
+      "description": "Shear plus a cold steel-blue vibrance grade",
+      "category": "Color & Look",
+      "file": "presets/steel_wash.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "pickle_juice",
+      "name": "Pickle Juice",
+      "description": "Shear plus a strongly green-skewed vibrance grade",
+      "category": "Color & Look",
+      "file": "presets/pickle_juice.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "septic",
+      "name": "Septic",
+      "description": "Green/magenta-skewed vibrance grade — a sickly colour cast",
+      "category": "Color & Look",
+      "file": "presets/septic.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "wbflare",
+      "name": "WB Flare",
+      "description": "Wide bilateral blur — soft, blown-out white-balance glow",
+      "category": "Color & Look",
+      "file": "presets/wbflare.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "wbflare_pro",
+      "name": "WB Flare Pro",
+      "description": "Bilateral blur with a configurable sigma",
+      "category": "Color & Look",
+      "file": "presets/wbflare_pro.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "xpiritualism",
+      "name": "Xpiritualism",
+      "description": "Multi-layer bloom with a pastel colour pass — soft, dreamy glow",
+      "category": "Color & Look",
+      "file": "presets/xpiritualism.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "zapruder",
+      "name": "Zapruder",
+      "description": "Frame-difference amplification with colour correction and DCT denoise — degraded found-footage look",
+      "category": "Color & Look",
+      "file": "presets/zapruder.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "bad_predator",
+      "name": "Bad Predator",
+      "description": "Heat-vision look — amplified frame differences with a hot false-colour grade",
+      "category": "Color & Look",
+      "file": "presets/bad_predator.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "ball_point_pen",
+      "name": "Ball Point Pen",
+      "description": "Frame-difference edges with deinterlace artifacts and colour balance — inked sketch look",
+      "category": "Color & Look",
+      "file": "presets/ball_point_pen.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "light_snow",
+      "name": "Light Snow",
+      "description": "Motion-interpolated frames with chroma shift and debanding — a light static shimmer",
+      "category": "Color & Look",
+      "file": "presets/light_snow.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "rb_blur",
+      "name": "RB Blur",
+      "description": "Debanding (gradfun) — smooths banding in flat gradients like skies and shadows",
+      "category": "Color & Look",
+      "file": "presets/rb_blur.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "rb_blur_pro",
+      "name": "RB Blur Pro",
+      "description": "Debanding (gradfun) with strength and radius controls",
+      "category": "Color & Look",
+      "file": "presets/rb_blur_pro.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "recalled_sensor",
+      "name": "Recalled Sensor",
+      "description": "Strong frame-difference bloom — edges burn bright like overexposure",
+      "category": "Color & Look",
+      "file": "presets/recalled_sensor.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "recalled_sensor_pro",
+      "name": "Recalled Sensor Pro",
+      "description": "Frame-difference bloom with radius and intensity controls",
+      "category": "Color & Look",
+      "file": "presets/recalled_sensor_pro.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "soapblind",
+      "name": "Soapblind",
+      "description": "Heavy wavelet denoise — plasticky, smoothed, soap-in-the-eyes look",
+      "category": "Color & Look",
+      "file": "presets/soapblind.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "dither",
+      "name": "Dither",
+      "description": "Adaptive-palette dithering — Floyd-Steinberg, Atkinson, Sierra, Bayer and more, with chunky Pixel Size",
+      "category": "Color & Look",
+      "file": "presets/dither.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "retro_dither",
+      "name": "Retro Dither",
+      "description": "Dither onto a classic fixed palette — 1-bit B&W, Game Boy, CGA, EGA, C64, PICO-8, phosphors, or your own colors",
+      "category": "Color & Look",
+      "file": "presets/retro_dither.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "ordered_dither",
+      "name": "Ordered Dither",
+      "description": "Bayer, clustered-dot, blue-noise and static dither patterns onto a palette or posterized colors, optionally animated",
+      "category": "Color & Look",
+      "file": "presets/ordered_dither.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "neon_edges",
+      "name": "Neon Edges",
+      "description": "Glowing colored edge outlines over a dimmed, original or black background",
+      "category": "Color & Look",
+      "file": "presets/neon_edges.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "cartoon",
+      "name": "Cartoon",
+      "description": "Flat posterized colors with inked outlines",
+      "category": "Color & Look",
+      "file": "presets/cartoon.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "sketch",
+      "name": "Sketch",
+      "description": "Pencil, colored-pencil, watercolor-style and painterly looks",
+      "category": "Color & Look",
+      "file": "presets/sketch.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "kmeans_palette",
+      "name": "K-Means Palette",
+      "description": "Snap the video to its N dominant colors, optionally dithered",
+      "category": "Color & Look",
+      "file": "presets/kmeans_palette.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "photobooth",
+      "name": "Filter Library",
+      "description": "Every photo-booth filter in one list — plus any you drop into ~/.videobeaux/filters/ (Negative, Game Boy, VHS, CRT, halftone, comic, fisheye…)",
+      "category": "Color & Look",
+      "file": "presets/photobooth.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "ascii_art",
+      "name": "ASCII Art",
+      "description": "Rebuild the video from text characters — choose character set, colors (matrix green, amber…), size and edge boost",
+      "category": "Color & Look",
+      "file": "presets/ascii_art.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "negative",
+      "name": "Negative",
+      "description": "Invert the picture like a photo negative — or flip only the brightness and keep the colors",
+      "category": "Color & Look",
+      "file": "presets/negative.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "black_white",
+      "name": "Black & White",
+      "description": "High-contrast black and white with local contrast boost (faces and texture pop), optional film grain",
+      "category": "Color & Look",
+      "file": "presets/black_white.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "sepia",
+      "name": "Sepia & Tones",
+      "description": "Antique single-tone looks: sepia, cyanotype blue, rose, forest or gold",
+      "category": "Color & Look",
+      "file": "presets/sepia.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "thermal",
+      "name": "Thermal",
+      "description": "Thermal-camera false color — pick the heat palette (inferno, jet, turbo, hot, plasma…)",
+      "category": "Color & Look",
+      "file": "presets/thermal.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "infrared",
+      "name": "Infrared Film",
+      "description": "False-color infrared film look — foliage turns pink and red, skies go dark",
+      "category": "Color & Look",
+      "file": "presets/infrared.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "solarize",
+      "name": "Solarize",
+      "description": "Darkroom solarization — tones above the threshold flip, giving glowing metallic edges",
+      "category": "Color & Look",
+      "file": "presets/solarize.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "posterize",
+      "name": "Posterize",
+      "description": "Reduce each color channel to a few flat levels",
+      "category": "Color & Look",
+      "file": "presets/posterize.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "lomo",
+      "name": "Lomo",
+      "description": "Cross-processed toy-camera look: punchy curves, color cast and dark vignette corners",
+      "category": "Color & Look",
+      "file": "presets/lomo.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "hue_cycle",
+      "name": "Hue Cycle",
+      "description": "Rotate every color around the color wheel continuously",
+      "category": "Color & Look",
+      "file": "presets/hue_cycle.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "pop_art",
+      "name": "Pop Art",
+      "description": "Warhol-style flat-color panels — four colorways in a 2×2 grid, or one palette over the whole frame",
+      "category": "Color & Look",
+      "file": "presets/pop_art.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint",
+      "description": "Technical-drawing look — white edge lines on blueprint blue, with an optional grid",
+      "category": "Color & Look",
+      "file": "presets/blueprint.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "emboss",
+      "name": "Emboss",
+      "description": "Raised-relief emboss lit from any angle, in gray or keeping the colors",
+      "category": "Color & Look",
+      "file": "presets/emboss.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "oil_paint",
+      "name": "Oil Paint",
+      "description": "Painterly oil-paint look: smoothed brush regions, posterized tones and a little canvas relief",
+      "category": "Color & Look",
+      "file": "presets/oil_paint.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "led_wall",
+      "name": "LED Wall",
+      "description": "The picture rebuilt from a grid of round glowing LEDs, like a stadium video wall",
+      "category": "Color & Look",
+      "file": "presets/led_wall.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "pixelate",
+      "name": "Pixelate",
+      "description": "Chunky square pixels — a mosaic of any block size",
+      "category": "Color & Look",
+      "file": "presets/pixelate.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "color_pass",
+      "name": "Color Pass",
+      "description": "Keep one color range and turn everything else gray (or remove just that color) — a red dress in a gray world",
+      "category": "Color & Look",
+      "file": "presets/color_pass.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "proc_amp",
+      "name": "Proc Amp",
+      "description": "Video processing amp: brightness, contrast, saturation, hue rotation, gamma, black/white levels, color temperature, broadcast-safe clamp",
+      "category": "Color & Look",
+      "file": "presets/proc_amp.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "face_track",
+      "name": "Face Track",
+      "description": "Detect and track faces with boxes, brackets, IDs, trails, a spotlight, or an image pasted on each face",
+      "category": "Vision & Tracking",
+      "file": "presets/face_track.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "face_redact",
+      "name": "Face Redact",
+      "description": "Blur, pixelate, fill or dither over tracked faces — or hide everything except the faces",
+      "category": "Vision & Tracking",
+      "file": "presets/face_redact.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "face_follow",
+      "name": "Face Follow",
+      "description": "Smart reframe: a smoothed virtual camera that pans and zooms to keep a face in shot",
+      "category": "Vision & Tracking",
+      "file": "presets/face_follow.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "motion_ghost",
+      "name": "Motion Ghost",
+      "description": "Isolate what moves — tint it, show only the movers, or leave glowing motion trails",
+      "category": "Vision & Tracking",
+      "file": "presets/motion_ghost.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "feature_trails",
+      "name": "Feature Trails",
+      "description": "Tracking-HUD look: tracked points, trails and connecting lines over the video",
+      "category": "Vision & Tracking",
+      "file": "presets/feature_trails.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "face_warp",
+      "name": "Face Warp",
+      "description": "Big head, tiny head or big eyes — warps tracked faces (works on several faces at once)",
+      "category": "Vision & Tracking",
+      "file": "presets/face_warp.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "face_swap",
+      "name": "Face Swap",
+      "description": "Swap the two biggest faces in the shot, colour-matched with a soft edge",
+      "category": "Vision & Tracking",
+      "file": "presets/face_swap.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "remove_background",
+      "name": "Remove Background",
+      "description": "Cut the subject out and put anything behind it — or export transparent WebM/MOV. Static-camera mode needs no download; optional local AI models for harder shots",
+      "category": "Layout & Overlay",
+      "file": "presets/remove_background.vbpreset.json",
+      "clips": 2,
+      "steps": 1
+    },
+    {
+      "id": "chroma_key",
+      "name": "Chroma Key",
+      "description": "Remove a green/blue screen (or any solid color) and put a color, image or another video behind — or export transparent WebM/MOV. Auto-detects the screen color",
+      "category": "Layout & Overlay",
+      "file": "presets/chroma_key.vbpreset.json",
+      "clips": 2,
+      "steps": 1
+    },
+    {
+      "id": "luma_key",
+      "name": "Luma Key",
+      "description": "Knock out the darks or brights (black backgrounds, white skies); screen/add blend modes for fire, smoke and light leaks",
+      "category": "Layout & Overlay",
+      "file": "presets/luma_key.vbpreset.json",
+      "clips": 2,
+      "steps": 1
+    },
+    {
+      "id": "stack_2x",
+      "name": "Stack 2×",
+      "description": "Stack two videos vertically (input on top, input2 on bottom)",
+      "category": "Layout & Overlay",
+      "file": "presets/stack_2x.vbpreset.json",
+      "clips": 2,
+      "steps": 1
+    },
+    {
+      "id": "triptych",
+      "name": "Triptych",
+      "description": "Arrange three videos in a symmetric hstack or vstack layout",
+      "category": "Layout & Overlay",
+      "file": "presets/triptych.vbpreset.json",
+      "clips": 3,
+      "steps": 1
+    },
+    {
+      "id": "layer_blend",
+      "name": "Layer Blend",
+      "description": "Layer two videos with per-layer opacity and a blend mode — multiply, screen, color burn, difference, overlay and more. Choose whose audio to keep",
+      "category": "Layout & Overlay",
+      "file": "presets/layer_blend.vbpreset.json",
+      "clips": 2,
+      "steps": 1
+    },
+    {
+      "id": "picture_in_picture",
+      "name": "Picture-in-Picture",
+      "description": "A small second video inset over the main one — pick the corner, size, border, opacity and whose audio you hear; swap to flip which is full-screen",
+      "category": "Layout & Overlay",
+      "file": "presets/picture_in_picture.vbpreset.json",
+      "clips": 2,
+      "steps": 1
+    },
+    {
+      "id": "quad_split",
+      "name": "Quad Split",
+      "description": "Split screen: up to four videos in a 2×2 grid, side by side, stacked, or one big plus three small, with adjustable gaps",
+      "category": "Layout & Overlay",
+      "file": "presets/quad_split.vbpreset.json",
+      "clips": 3,
+      "steps": 1
+    },
+    {
+      "id": "video_wall",
+      "name": "Video Wall",
+      "description": "The picture repeated in a grid of tiles — plain repeats, mirrored tiles, or a delay wall where each tile lags a bit more",
+      "category": "Layout & Overlay",
+      "file": "presets/video_wall.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "zoom",
+      "name": "Zoom",
+      "description": "Zoom in by a percentage toward a point you choose — the frame keeps its size",
+      "category": "Layout & Overlay",
+      "file": "presets/zoom.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "rotate",
+      "name": "Rotate",
+      "description": "Turn the picture upside down, on its side, tilted at any angle (45°…) or slowly spinning — the output file really is rotated, with a choice of what happens to the corners",
+      "category": "Layout & Overlay",
+      "file": "presets/rotate.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "trim",
+      "name": "Trim",
+      "description": "Extracts a single section of a video by timestamp — grab a clip from the middle, or trim off the start.",
+      "category": "Cut & Assemble",
+      "file": "presets/trim.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "concat",
+      "name": "Concat",
+      "description": "Join two videos back to back — first then second. Good for adding a slate before the main video.",
+      "category": "Cut & Assemble",
+      "file": "presets/concat.vbpreset.json",
+      "clips": 2,
+      "steps": 1
+    },
+    {
+      "id": "wipe_transitions",
+      "name": "Wipe Transitions",
+      "description": "Combine two videos with a transitional wipe using ffmpeg's xfade filter",
+      "category": "Cut & Assemble",
+      "file": "presets/wipe_transitions.vbpreset.json",
+      "clips": 2,
+      "steps": 1
+    },
+    {
+      "id": "fade_flash",
+      "name": "Fade & Flash",
+      "description": "Fade in/out from black, white or any color, plus timed flashes that decay or snap on/off; optionally fades the audio too",
+      "category": "Cut & Assemble",
+      "file": "presets/fade_flash.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "soundtrack",
+      "name": "Add Audio",
+      "description": "Put your own music or audio under a video — replace the sound, mix it in, or duck it under the original voice",
+      "category": "Cut & Assemble",
+      "file": "presets/soundtrack.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "convert_mux",
+      "name": "Convert",
+      "description": "General-purpose converter — codec, quality, and format control. Output container is set by the Output node.",
+      "category": "Media Tools",
+      "file": "presets/convert_mux.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "resize",
+      "name": "Resize",
+      "description": "Resize video to specific dimensions",
+      "category": "Media Tools",
+      "file": "presets/resize.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "shortify",
+      "name": "Shortify",
+      "description": "Converts a video to vertical Shorts/Reels format with a blurred, enlarged background fill instead of black bars.",
+      "category": "Media Tools",
+      "file": "presets/shortify.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "tonemap_hdr_sdr",
+      "name": "Tonemap HDR→SDR",
+      "description": "Tonemap HDR content to SDR",
+      "category": "Media Tools",
+      "file": "presets/tonemap_hdr_sdr.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "stabilize",
+      "name": "Stabilize",
+      "description": "Remove camera shake with feature tracking and a smoothed camera path",
+      "category": "Media Tools",
+      "file": "presets/stabilize.vbpreset.json",
+      "clips": 1,
+      "steps": 1
+    },
+    {
+      "id": "chain_steady_warm_fast",
+      "name": "Steady, Warm, Fast",
+      "description": "Steady the shake, warm the colour, then speed it up.",
+      "category": "Chains",
+      "file": "presets/chain_steady_warm_fast.vbpreset.json",
+      "clips": 1,
+      "steps": 3
+    },
+    {
+      "id": "chain_thermal_echo_crt",
+      "name": "Thermal Echo CRT",
+      "description": "Heat-map colours, a mirror echo, then an old CRT screen.",
+      "category": "Chains",
+      "file": "presets/chain_thermal_echo_crt.vbpreset.json",
+      "clips": 1,
+      "steps": 3
+    },
+    {
+      "id": "chain_night_tape",
+      "name": "Night Tape",
+      "description": "Night vision, VHS tracking, then a weak signal.",
+      "category": "Chains",
+      "file": "presets/chain_night_tape.vbpreset.json",
+      "clips": 1,
+      "steps": 3
+    },
+    {
+      "id": "chain_backwards_strobe",
+      "name": "Backwards Strobe",
+      "description": "Play it backwards, cut it into strobes, then freeze the frames.",
+      "category": "Chains",
+      "file": "presets/chain_backwards_strobe.vbpreset.json",
+      "clips": 1,
+      "steps": 3
+    },
+    {
+      "id": "chain_ghost_layer",
+      "name": "Ghost Layer",
+      "description": "Blend a second clip over the first, feed it back, then add edges.",
+      "category": "Chains",
+      "file": "presets/chain_ghost_layer.vbpreset.json",
+      "clips": 2,
+      "steps": 3
+    },
+    {
+      "id": "chain_stacked_sort",
+      "name": "Stacked Sort",
+      "description": "Stack two clips, pixel-sort the result, then add tracking noise.",
+      "category": "Chains",
+      "file": "presets/chain_stacked_sort.vbpreset.json",
+      "clips": 2,
+      "steps": 3
+    },
+    {
+      "id": "chain_three_screens",
+      "name": "Three Screens, One Glitch",
+      "description": "Three clips side by side, then chromatic pulses and a CRT.",
+      "category": "Chains",
+      "file": "presets/chain_three_screens.vbpreset.json",
+      "clips": 3,
+      "steps": 3
+    },
+    {
+      "id": "chain_dot_drift",
+      "name": "Dot Drift",
+      "description": "Halftone dots, a warp, then a palette of a few colours.",
+      "category": "Chains",
+      "file": "presets/chain_dot_drift.vbpreset.json",
+      "clips": 1,
+      "steps": 3
+    }
+  ]
+}

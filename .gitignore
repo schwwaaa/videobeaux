@@ -2,7 +2,6 @@
 inputs/
 outputs/
 .DS_Store
-Examples/
 env/
 ideas/
 *.mp4

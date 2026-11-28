@@ -1,0 +1,101 @@
+{
+  "presetFormatVersion": 1,
+  "savedAt": "2026-11-01T04:33:06.259Z",
+  "nodes": [
+    {
+      "id": "input-1",
+      "type": "inputNode",
+      "position": {
+        "x": 0,
+        "y": 120
+      },
+      "data": {
+        "filePath": "{{sample}}"
+      },
+      "deletable": false
+    },
+    {
+      "id": "effect-1-1",
+      "type": "effectNode",
+      "position": {
+        "x": 380,
+        "y": 60
+      },
+      "data": {
+        "program": "night_vision",
+        "args": {}
+      }
+    },
+    {
+      "id": "effect-1-2",
+      "type": "effectNode",
+      "position": {
+        "x": 900,
+        "y": 60
+      },
+      "data": {
+        "program": "vhs_tracking",
+        "args": {}
+      }
+    },
+    {
+      "id": "effect-1-3",
+      "type": "effectNode",
+      "position": {
+        "x": 1420,
+        "y": 60
+      },
+      "data": {
+        "program": "weak_signal",
+        "args": {}
+      }
+    },
+    {
+      "id": "output-1",
+      "type": "outputNode",
+      "position": {
+        "x": 1940,
+        "y": 120
+      },
+      "data": {
+        "filePath": "{{outputs}}/chain_night_tape.mp4",
+        "format": "mp4"
+      },
+      "deletable": false
+    }
+  ],
+  "edges": [
+    {
+      "id": "xy-edge__input-1-effect-1-1",
+      "source": "input-1",
+      "target": "effect-1-1",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    },
+    {
+      "id": "xy-edge__effect-1-1-effect-1-2",
+      "source": "effect-1-1",
+      "target": "effect-1-2",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    },
+    {
+      "id": "xy-edge__effect-1-2-effect-1-3",
+      "source": "effect-1-2",
+      "target": "effect-1-3",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    },
+    {
+      "id": "xy-edge__effect-1-3-output-1",
+      "source": "effect-1-3",
+      "target": "output-1",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    }
+  ]
+}

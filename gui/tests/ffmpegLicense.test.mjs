@@ -44,6 +44,7 @@ function fakeBinaryGz(text) {
   return gzipSync(Buffer.from(script))
 }
 const fakeDownload = (gzByUrl) => async (url, dest) => { writeFileSync(dest, gzByUrl(url)) }
+// The runtime lists only macOS builds, so these tests name the platform they are for instead of using the host's (CI runs on Linux).
 const runtimeFor = (tag) => ({
   tag, urlBase: 'https://example.invalid',
   assets: { darwin_arm64: { ffmpeg: 'ffmpeg.gz', ffprobe: 'ffprobe.gz' }, darwin_x64: { ffmpeg: 'ffmpeg.gz', ffprobe: 'ffprobe.gz' } }
@@ -52,7 +53,7 @@ const runtimeFor = (tag) => ({
 test('installFfmpeg refuses a nonfree build and removes it', { skip: process.platform === 'win32' }, async () => {
   const dir = mkdtempSync(join(tmpdir(), 'vb-ff-'))
   await assert.rejects(
-    installFfmpeg({ targetDir: dir, runtime: runtimeFor('t'), platform: process.platform, download: fakeDownload(() => fakeBinaryGz(SHIPPED_6_0)) }),
+    installFfmpeg({ targetDir: dir, runtime: runtimeFor('t'), platform: 'darwin', arch: 'arm64', download: fakeDownload(() => fakeBinaryGz(SHIPPED_6_0)) }),
     /nonfree/
   )
   assert.equal(existsSync(join(dir, 'ffmpeg')), false)
@@ -60,7 +61,7 @@ test('installFfmpeg refuses a nonfree build and removes it', { skip: process.pla
 
 test('installFfmpeg accepts a GPL build without nonfree', { skip: process.platform === 'win32' }, async () => {
   const dir = mkdtempSync(join(tmpdir(), 'vb-ff-'))
-  const r = await installFfmpeg({ targetDir: dir, runtime: runtimeFor('t'), platform: process.platform, download: fakeDownload(() => fakeBinaryGz(HOMEBREW_FULL)) })
+  const r = await installFfmpeg({ targetDir: dir, runtime: runtimeFor('t'), platform: 'darwin', arch: 'arm64', download: fakeDownload(() => fakeBinaryGz(HOMEBREW_FULL)) })
   assert.equal(r.license.flavor, 'gpl')
   assert.equal(existsSync(join(dir, 'ffmpeg')), true)
 })
@@ -72,8 +73,8 @@ test('allowFallback uses devFallback only when our release cannot be downloaded'
     if (url.includes('/ours/')) throw new Error('404')
     writeFileSync(dest, fakeBinaryGz(SHIPPED_6_0))
   }
-  await assert.rejects(installFfmpeg({ targetDir: dir, runtime, platform: process.platform, download }), /404/)   // installer path: no fallback
-  const r = await installFfmpeg({ targetDir: dir, runtime, platform: process.platform, download, allowFallback: true })
+  await assert.rejects(installFfmpeg({ targetDir: dir, runtime, platform: 'darwin', arch: 'arm64', download }), /404/)   // installer path: no fallback
+  const r = await installFfmpeg({ targetDir: dir, runtime, platform: 'darwin', arch: 'arm64', download, allowFallback: true })
   assert.equal(r.fallback, true)
 })
 

@@ -1,0 +1,87 @@
+{
+  "presetFormatVersion": 1,
+  "savedAt": "2026-11-01T04:33:06.257Z",
+  "nodes": [
+    {
+      "id": "input-1",
+      "type": "inputNode",
+      "position": {
+        "x": 0,
+        "y": 120
+      },
+      "data": {
+        "filePath": "{{sample}}"
+      },
+      "deletable": false
+    },
+    {
+      "id": "input-2",
+      "type": "inputNode",
+      "position": {
+        "x": 0,
+        "y": 400
+      },
+      "data": {
+        "filePath": "{{sample2}}"
+      }
+    },
+    {
+      "id": "effect-1-1",
+      "type": "effectNode",
+      "position": {
+        "x": 380,
+        "y": 60
+      },
+      "data": {
+        "program": "luma_key",
+        "args": {
+          "key": "dark",
+          "tolerance": 0.12,
+          "softness": 0.08,
+          "composite": "key (cut out)",
+          "view": "checkerboard",
+          "invert": false
+        }
+      }
+    },
+    {
+      "id": "output-1",
+      "type": "outputNode",
+      "position": {
+        "x": 900,
+        "y": 120
+      },
+      "data": {
+        "filePath": "{{outputs}}/luma_key.mp4",
+        "format": "mp4"
+      },
+      "deletable": false
+    }
+  ],
+  "edges": [
+    {
+      "id": "xy-edge__input-1-effect-1-1",
+      "source": "input-1",
+      "target": "effect-1-1",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    },
+    {
+      "id": "xy-edge__input-2-effect-1-1-bg_video",
+      "source": "input-2",
+      "target": "effect-1-1",
+      "sourceHandle": null,
+      "targetHandle": "bg_video",
+      "type": "smoothstep"
+    },
+    {
+      "id": "xy-edge__effect-1-1-output-1",
+      "source": "effect-1-1",
+      "target": "output-1",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    }
+  ]
+}
