@@ -19,7 +19,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { os: macos-14, arch: arm64 }          # Apple silicon runner
+          - { os: macos-15, arch: arm64 }          # Apple silicon runner (macos-14 is rejected for this account)
           - { os: macos-15-intel, arch: x64 }      # Intel runner (macos-13 was retired by GitHub)
     runs-on: ${{ matrix.os }}
     steps:
