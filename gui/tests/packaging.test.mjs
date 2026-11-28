@@ -51,7 +51,7 @@ test('the afterPack hook finds Mach-O binaries by their header and ignores every
   const { machoFiles } = createRequire(import.meta.url)('../scripts/after-pack.cjs')
   const { mkdtempSync, writeFileSync, mkdirSync, symlinkSync } = await import('node:fs')
   const { tmpdir } = await import('node:os')
-  const { join } = await import('node:path')
+  const { join, sep } = await import('node:path')
   const d = mkdtempSync(join(tmpdir(), 'afterpack-'))
   mkdirSync(join(d, 'lib'))
   writeFileSync(join(d, 'python3'), Buffer.from([0xcf, 0xfa, 0xed, 0xfe, 0, 0]))            // thin 64-bit Mach-O
@@ -59,7 +59,8 @@ test('the afterPack hook finds Mach-O binaries by their header and ignores every
   writeFileSync(join(d, 'readme.txt'), 'hello')
   writeFileSync(join(d, 'short'), Buffer.from([0xcf]))                                       // too short to be a header
   symlinkSync(join(d, 'python3'), join(d, 'python3.link'))                                  // symlinks are left alone
-  const found = machoFiles(d).map(p => p.slice(d.length + 1)).sort()
+  // Windows writes lib\mod.so; compare with forward slashes on every platform
+  const found = machoFiles(d).map(p => p.slice(d.length + 1).split(sep).join('/')).sort()
   assert.deepEqual(found, ['lib/mod.so', 'python3'])
 })
 
