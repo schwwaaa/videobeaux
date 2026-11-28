@@ -192,6 +192,11 @@ export default {
    "label": "Film scratches",
    "reason": "Old film: dust, scratches and snow."
   },
+  "l_frame": {
+   "category": "look",
+   "label": "Instant frame",
+   "reason": "The picture sits in a thick-bottomed frame, like a printed snapshot."
+  },
   "l_hatch": {
    "category": "look",
    "label": "Pen hatching",
@@ -591,6 +596,7 @@ export default {
   "picture_in_picture": "y_pip",
   "pixel_sort": "g_sort",
   "pixelate": "l_dots",
+  "polaroid": "l_frame",
   "pop_art": "l_pop",
   "posterize": "l_steps",
   "proc_amp": "l_sliders",

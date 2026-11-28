@@ -226,6 +226,9 @@ motif("l_bloom", "look", "Bloom", "A dramatic bloom around everything bright.",
 motif("l_bw", "look", "Split light / dark", "Brightness is inverted, drained or toned.",
       ["black_white", "negative", "solarize", "sepia"],
       T([(0, 32), (0, 0), (32, 0)], D) + T([(64, 0), (64, 32), (32, 32)], L) + CO(32, 16, 8, D, 2.2) + P("M32 8V24", L, 2.2))
+motif("l_frame", "look", "Instant frame", "The picture sits in a thick-bottomed frame, like a printed snapshot.",
+      ["polaroid"],
+      R(6, 3, 52, 26, L) + RO(6, 3, 52, 26, D, 1.6) + R(11, 7, 42, 15, M) + RO(11, 7, 42, 15, D, 1.4))
 motif("l_heat", "look", "Heat blobs", "A heat-map: colour mapped to temperature or light level.",
       ["thermal", "infrared", "night_vision"],
       '<ellipse cx="20" cy="16" rx="16" ry="12" fill="rgba(8,8,8,0.14)"/><ellipse cx="20" cy="16" rx="10" ry="7" fill="rgba(8,8,8,0.24)"/>'

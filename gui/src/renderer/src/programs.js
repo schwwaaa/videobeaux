@@ -155,6 +155,7 @@ export const CATEGORIES = [
       { id: 'negative', label: 'Negative', description: 'Invert the picture like a photo negative — or flip only the brightness and keep the colors', args: [] },
       { id: 'black_white', label: 'Black & White', description: 'High-contrast black and white with local contrast boost (faces and texture pop), optional film grain', args: [] },
       { id: 'sepia', label: 'Sepia & Tones', description: 'Antique single-tone looks: sepia, cyanotype blue, rose, forest or gold', args: [] },
+      { id: 'polaroid', label: 'Polaroid', description: 'Puts the picture in an instant-photo frame: a white, cream or black border with a thicker bottom edge', args: [] },
       { id: 'thermal', label: 'Thermal', description: 'Thermal-camera false color — pick the heat palette (inferno, jet, turbo, hot, plasma…)', args: [] },
       { id: 'infrared', label: 'Infrared Film', description: 'False-color infrared film look — foliage turns pink and red, skies go dark', args: [] },
       { id: 'solarize', label: 'Solarize', description: 'Darkroom solarization — tones above the threshold flip, giving glowing metallic edges', args: [] },

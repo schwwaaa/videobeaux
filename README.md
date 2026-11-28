@@ -368,6 +368,7 @@ _Colour grading and stylization — grades, LUTs, film/night-vision looks, halft
 | Negative | Invert the picture like a photo negative — or flip only the brightness and keep the colors |
 | Black & White | High-contrast black and white with local contrast boost (faces and texture pop), optional film grain |
 | Sepia & Tones | Antique single-tone looks: sepia, cyanotype blue, rose, forest or gold |
+| Polaroid | Puts the picture in an instant-photo frame: a white, cream or black border with a thicker bottom edge |
 | Thermal | Thermal-camera false color — pick the heat palette (inferno, jet, turbo, hot, plasma…) |
 | Infrared Film | False-color infrared film look — foliage turns pink and red, skies go dark |
 | Solarize | Darkroom solarization — tones above the threshold flip, giving glowing metallic edges |
