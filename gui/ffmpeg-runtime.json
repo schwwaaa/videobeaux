@@ -7,10 +7,6 @@
       "ffmpeg": "ffmpeg-darwin-arm64.gz",
       "ffprobe": "ffprobe-darwin-arm64.gz"
     },
-    "darwin_x64": {
-      "ffmpeg": "ffmpeg-darwin-x64.gz",
-      "ffprobe": "ffprobe-darwin-x64.gz"
-    },
     "win32_x64": {
       "ffmpeg": "ffmpeg-win32-x64.gz",
       "ffprobe": "ffprobe-win32-x64.gz"
@@ -24,10 +20,6 @@
       "darwin_arm64": {
         "ffmpeg": "ffmpeg-darwin-arm64.gz",
         "ffprobe": "ffprobe-darwin-arm64.gz"
-      },
-      "darwin_x64": {
-        "ffmpeg": "ffmpeg-darwin-x64.gz",
-        "ffprobe": "ffprobe-darwin-x64.gz"
       },
       "win32_x64": {
         "ffmpeg": "ffmpeg-win32-x64.gz",
