@@ -53,9 +53,15 @@ jobs:
     steps:
       - uses: actions/download-artifact@v4
         with: { path: installers, merge-multiple: true }
-      - uses: softprops/action-gh-release@v2
-        with:
-          draft: true
-          generate_release_notes: true
-          prerelease: ${{ contains(github.ref_name, '-') }}   # v0.1.1-alpha.1 → marked pre-release
-          files: installers/*
+      # Uses the gh CLI that GitHub's runners already have, not a third-party action (this repo's Actions policy
+      # only allows actions from schwwaaa or GitHub, and a disallowed action stops the whole workflow from starting).
+      - name: Create the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}   # no checkout in this job, so gh needs to be told the repo
+          TAG: ${{ github.ref_name }}
+        run: |
+          # v0.1.1-alpha.1 → marked pre-release
+          pre=""
+          case "$TAG" in *-*) pre="--prerelease" ;; esac
+          gh release create "$TAG" installers/* --draft --title "Videobeaux $TAG" --generate-notes $pre

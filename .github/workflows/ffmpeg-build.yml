@@ -116,11 +116,17 @@ jobs:
           json.dump(out, open("out/ffmpeg-runtime.sha256.json", "w"), indent=2)
           print(json.dumps(out, indent=2))
           EOF
-      - uses: softprops/action-gh-release@v2
-        with:
-          files: out/*
-          body: |
-            Static ffmpeg/ffprobe for Videobeaux. GPL build, **not** `--enable-nonfree`.
-            Source archives for every component are attached (`sources-*.tar`), with `SOURCES.txt` (SHA-256),
-            `BUILDCONF.txt` (configure line) and `FFMPEG-LICENSES.txt`.
-            `ffmpeg-runtime.sha256.json` holds the checksums to pin in `gui/ffmpeg-runtime.json`.
+      # gh CLI, not a third-party action: this repo's Actions policy only allows actions from schwwaaa or GitHub.
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}   # no checkout in this job, so gh needs to be told the repo
+          TAG: ${{ github.ref_name }}
+        run: |
+          cat > notes.md <<'EOF'
+          Static ffmpeg/ffprobe for Videobeaux. GPL build, **not** `--enable-nonfree`.
+          Source archives for every component are attached (`sources-*.tar`), with `SOURCES.txt` (SHA-256),
+          `BUILDCONF.txt` (configure line) and `FFMPEG-LICENSES.txt`.
+          `ffmpeg-runtime.sha256.json` holds the checksums to pin in `gui/ffmpeg-runtime.json`.
+          EOF
+          gh release create "$TAG" out/* --title "ffmpeg $TAG" --notes-file notes.md
