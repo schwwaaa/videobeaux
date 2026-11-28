@@ -68,6 +68,7 @@
     "afterPack": "scripts/after-pack.cjs",
     "win": {
       "target": "nsis",
+      "artifactName": "videobeaux.${ext}",
       "icon": "build/icon.ico"
     },
     "mac": {
@@ -85,6 +86,7 @@
           ]
         }
       ],
+      "artifactName": "videobeaux.${ext}",
       "category": "public.app-category.video",
       "icon": "build/icon.icns",
       "identity": null
