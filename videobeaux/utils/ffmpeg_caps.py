@@ -134,6 +134,9 @@ def check_command(cmd: List[str]) -> Optional[str]:
 
 
 def main(argv: Optional[List[str]] = None) -> int:
+    # Windows consoles default to cp1252, which cannot print the check marks below.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     argv = list(sys.argv[1:] if argv is None else argv)
     binary = "ffmpeg"
     if "--ffmpeg" in argv:
