@@ -20,6 +20,9 @@ __pycache__/
 # Distribution / packaging
 .Python
 build/
+# gui/build holds the app icons and install notes, which the installer build needs. Keep it, except the marketing one-sheet.
+!gui/build/
+gui/build/onesheet/
 develop-eggs/
 dist/
 downloads/
@@ -27,6 +30,8 @@ eggs/
 .eggs/
 lib/
 lib64/
+# the vendored Polar licence library (gui/vendor) has a lib/ folder that the Python rule above would hide
+!gui/vendor/electron-polar-license-package/lib/
 parts/
 sdist/
 var/
