@@ -37,16 +37,20 @@ jobs:
       - run: npm run dist
         env:
           CSC_IDENTITY_AUTO_DISCOVERY: 'false'   # never go looking for a signing certificate
+      # Copy the files into one flat folder first. upload-artifact keeps folder structure (gui/dist/..., gui/build/...),
+      # and the release job then saw folders named "build" and "dist" where it expected only files.
+      - name: Collect the release files
+        shell: bash
+        working-directory: .
+        run: |
+          mkdir -p release-files
+          cp gui/dist/*.dmg gui/dist/*.zip gui/dist/*.exe gui/build/README-install-*.txt release-files/ 2>/dev/null || true
+          ls -la release-files
       - uses: actions/upload-artifact@v4
         with:
           name: videobeaux-${{ matrix.name }}
           if-no-files-found: error
-          # the install notes testers follow for the first launch, attached to the release next to the installers
-          path: |
-            gui/dist/*.dmg
-            gui/dist/*.zip
-            gui/dist/*.exe
-            gui/build/README-install-*.txt
+          path: release-files/*
 
   release:
     if: startsWith(github.ref, 'refs/tags/v')
