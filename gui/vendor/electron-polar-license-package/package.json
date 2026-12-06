@@ -36,16 +36,6 @@
   "engines": {
     "node": ">=20"
   },
-  "peerDependencies": {
-    "electron": ">=35"
-  },
-  "devDependencies": {
-    "electron": "45.4.1"
-  },
-  "scripts": {
-    "test": "node scripts/test.mjs",
-    "test:electron": "node scripts/test-electron.mjs"
-  },
   "keywords": [
     "electron",
     "electron-package",
