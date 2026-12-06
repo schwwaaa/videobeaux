@@ -13,6 +13,7 @@ import { randomUUID } from 'crypto'
 import { execFile } from 'child_process'
 import { promisify } from 'util'
 import { downloadToFile } from './download.js'
+import { licenseStatus, activateLicense, releaseLicense, licenseLinks } from './license.js'
 import { findVenvPython, installPython } from './pythonSetup.js'
 import { ffmpegBinaryPath, inspectFfmpeg, installFfmpeg } from './toolsSetup.js'
 import pythonRuntime from '../../python-runtime.json'
@@ -757,12 +758,17 @@ app.whenReady().then(async () => {
   })
 
   // Only the project's own download pages — never an arbitrary URL from the renderer.
-  const EXTERNAL_LINKS = { ollama: 'https://ollama.com/download' }
+  const EXTERNAL_LINKS = { ollama: 'https://ollama.com/download', ...licenseLinks() }
   ipcMain.handle('shell:openExternal', (_, key) => {
     const url = EXTERNAL_LINKS[key]
     if (url) shell.openExternal(url)
     return !!url
   })
+
+  // Licence: the lock and the trial countdown are local. activate() is the only call that goes online, and only when the user enters a key.
+  ipcMain.handle('license:status', () => licenseStatus())
+  ipcMain.handle('license:activate', (_, key) => activateLicense(String(key ?? '')))
+  ipcMain.handle('license:release', () => releaseLicense())
 
   // ── First-run setup ──────────────────────────────────────────────────────────
   // Environment health check + model download, so a downloaded install can

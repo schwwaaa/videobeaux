@@ -86,6 +86,11 @@ contextBridge.exposeInMainWorld('electronAPI', {
   downloadKokoro: () => ipcRenderer.invoke('setup:downloadKokoro'),
   downloadBgModel: (id) => ipcRenderer.invoke('setup:downloadBgModel', id),
   openExternal: (key) => ipcRenderer.invoke('shell:openExternal', key),
+  license: {
+    status: () => ipcRenderer.invoke('license:status'),
+    activate: (key) => ipcRenderer.invoke('license:activate', key),
+    release: () => ipcRenderer.invoke('license:release'),
+  },
   onDownloadProgress: (cb) => {
     const handler = (_, data) => cb(data)
     ipcRenderer.on('setup:downloadProgress', handler)

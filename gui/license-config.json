@@ -1,0 +1,17 @@
+{
+  "_comment": "Polar IDs for the licence (gui/src/main/license.js). Replace each PASTE… value. Until production IDs are set, a packaged build stays locked; a dev run stays open. The IDs are not secrets: activation uses Polar's public customer-portal endpoints, and nothing here is a token. Dev runs use sandbox unless POLAR_ENV=production.",
+  "production": {
+    "organizationId": "be1a5423-d253-4a37-896d-d1a11809f392",
+    "benefitId": "68470496-5ccb-4b51-8722-9f18babad60c",
+    "trialBenefitId": "639a929f-4414-4d28-9c41-da6d8899d3ea"
+  },
+  "sandbox": {
+    "organizationId": "PASTE_SANDBOX_ORG_ID",
+    "benefitId": "PASTE_SANDBOX_PAID_BENEFIT_ID",
+    "trialBenefitId": "PASTE_SANDBOX_TRIAL_BENEFIT_ID"
+  },
+  "reclaimUrl": "PASTE_KEY_DELIVERY_WORKER_URL",
+  "buyUrl": "https://buy.polar.sh/polar_cl_nv6RTjV7iRqXuo4024mbOTxdOXyJEvyA0perU07un77",
+  "trialUrl": "https://buy.polar.sh/polar_cl_jM1yhzpj6jM9r3eSvSiR5VDZKZQHf9QFbD1GW2Jro1F",
+  "supportContact": "PASTE_SUPPORT_EMAIL"
+}

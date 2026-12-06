@@ -3,7 +3,9 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   main: {
-    plugins: [externalizeDepsPlugin()]
+    plugins: [externalizeDepsPlugin()],
+    // Licensing is on unless the build is started with VB_NO_LICENSE=1 (npm run dist:free). Set at build time, not run time.
+    define: { __VB_LICENSE__: JSON.stringify(process.env.VB_NO_LICENSE !== '1') }
   },
   preload: {
     plugins: [externalizeDepsPlugin()]

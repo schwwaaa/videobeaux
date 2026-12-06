@@ -1,0 +1,130 @@
+{
+  "presetFormatVersion": 1,
+  "savedAt": "2026-11-30T21:32:30.392Z",
+  "nodes": [
+    {
+      "id": "input-1",
+      "type": "inputNode",
+      "position": {
+        "x": -5976,
+        "y": -2541
+      },
+      "data": {
+        "filePath": "/Users/bozer/schwwaaa/silence_xtraction/commercial_megacut_1/ABC_Commercials.mp4",
+        "mode": "file"
+      },
+      "deletable": false
+    },
+    {
+      "id": "output-1",
+      "type": "outputNode",
+      "position": {
+        "x": -4610.138888888889,
+        "y": -2386.962643678161
+      },
+      "data": {
+        "filePath": "/Users/bozer/schwwaaa/silence_xtraction/commercial_megacut_1/abc_silent_r3.mp4",
+        "format": "mp4"
+      },
+      "deletable": false
+    },
+    {
+      "id": "effect-226-1795863262798",
+      "type": "effectNode",
+      "position": {
+        "x": -5673.389846743295,
+        "y": -2633.752873563218
+      },
+      "data": {
+        "program": "silence_xtraction",
+        "args": {
+          "stt_model": "/Users/bozer/Library/Application Support/videobeaux-gui/models/vosk-model-en-us-0.42-gigaspeech",
+          "min_d": 0.1,
+          "max_d": 10,
+          "adjuster": 0.08
+        }
+      }
+    },
+    {
+      "id": "effect-227-1795863314352",
+      "type": "effectNode",
+      "position": {
+        "x": -4950.155172413793,
+        "y": -2408.6168582375476
+      },
+      "data": {
+        "program": "concat",
+        "args": {}
+      }
+    },
+    {
+      "id": "input-228-1795863323389",
+      "type": "inputNode",
+      "position": {
+        "x": -5976,
+        "y": -2314
+      },
+      "data": {
+        "filePath": "/Users/bozer/schwwaaa/silence_xtraction/promo_bumps/silence_xtraction_intro_r1.mov",
+        "label": "Input 2"
+      }
+    },
+    {
+      "id": "effect-229-1795863350736",
+      "type": "effectNode",
+      "position": {
+        "x": -5416.390804597701,
+        "y": -2053.212643678161
+      },
+      "data": {
+        "program": "lagkage",
+        "args": {
+          "audio-mode": "base",
+          "layout-json": "/Users/bozer/Library/Application Support/videobeaux-gui/layouts/lagkage-effect-229-1795863350736.json"
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "xy-edge__input-1-effect-226-1795863262798",
+      "source": "input-1",
+      "target": "effect-226-1795863262798",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    },
+    {
+      "id": "xy-edge__input-228-1795863323389-effect-227-1795863314352",
+      "source": "input-228-1795863323389",
+      "target": "effect-227-1795863314352",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    },
+    {
+      "id": "xy-edge__effect-226-1795863262798-effect-229-1795863350736",
+      "source": "effect-226-1795863262798",
+      "target": "effect-229-1795863350736",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    },
+    {
+      "id": "xy-edge__effect-229-1795863350736-effect-227-1795863314352input2",
+      "source": "effect-229-1795863350736",
+      "target": "effect-227-1795863314352",
+      "sourceHandle": null,
+      "targetHandle": "input2",
+      "type": "smoothstep"
+    },
+    {
+      "id": "xy-edge__effect-227-1795863314352-output-1",
+      "source": "effect-227-1795863314352",
+      "target": "output-1",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    }
+  ]
+}

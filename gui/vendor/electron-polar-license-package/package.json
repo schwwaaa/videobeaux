@@ -1,0 +1,62 @@
+{
+  "name": "electron-polar-license-package",
+  "version": "0.1.0",
+  "description": "npm package for Electron apps: Polar.sh license keys. Activate once per computer, start instantly offline, never lock a user out mid-session.",
+  "license": "MIT OR Apache-2.0",
+  "author": "schwwaaa",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/schwwaaa/polar-license",
+    "directory": "packages/electron-polar-license-package"
+  },
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./core": "./lib/core.js",
+    "./ui/polar-license.js": "./ui/polar-license.js",
+    "./ui/polar-license.css": "./ui/polar-license.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "preload.js",
+    "lib/",
+    "ui/",
+    "docs/*.md",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE-MIT",
+    "LICENSE-APACHE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "electron": ">=35"
+  },
+  "devDependencies": {
+    "electron": "45.4.1"
+  },
+  "scripts": {
+    "test": "node scripts/test.mjs",
+    "test:electron": "node scripts/test-electron.mjs"
+  },
+  "keywords": [
+    "electron",
+    "electron-package",
+    "polar",
+    "polar-sh",
+    "license-key",
+    "licensing",
+    "software-licensing",
+    "license-activation",
+    "desktop-app",
+    "offline-first",
+    "drm-free"
+  ]
+}

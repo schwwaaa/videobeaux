@@ -1,0 +1,133 @@
+{
+  "presetFormatVersion": 1,
+  "savedAt": "2026-11-30T21:44:53.687Z",
+  "nodes": [
+    {
+      "id": "input-1",
+      "type": "inputNode",
+      "position": {
+        "x": -5980.5101938624475,
+        "y": -2335.0344802815985
+      },
+      "data": {
+        "filePath": "/Users/bozer/schwwaaa/silence_xtraction/forgedd/silent_forge_r1.mp4",
+        "mode": "file"
+      },
+      "deletable": false
+    },
+    {
+      "id": "output-1",
+      "type": "outputNode",
+      "position": {
+        "x": -4610.138888888889,
+        "y": -2386.962643678161
+      },
+      "data": {
+        "filePath": "/Users/bozer/schwwaaa/silence_xtraction/forgedd/silent_forge_r4.mp4",
+        "format": "mp4"
+      },
+      "deletable": false
+    },
+    {
+      "id": "effect-230-1796074373704",
+      "type": "effectNode",
+      "position": {
+        "x": -5596.067412331122,
+        "y": -2236.0310655122607
+      },
+      "data": {
+        "program": "trim",
+        "args": {
+          "start": "12.289",
+          "copy": true,
+          "end": "",
+          "duration": ""
+        }
+      }
+    },
+    {
+      "id": "input-232-1796074395681",
+      "type": "inputNode",
+      "position": {
+        "x": -6002.997371469947,
+        "y": -2620.6176364189523
+      },
+      "data": {
+        "filePath": "/Users/bozer/schwwaaa/silence_xtraction/promo_bumps/silence_xtraction_intro_r1.mov",
+        "label": "Input 2"
+      }
+    },
+    {
+      "id": "effect-234-1796074789288",
+      "type": "effectNode",
+      "position": {
+        "x": -5088.95435730344,
+        "y": -2144.8214188656225
+      },
+      "data": {
+        "program": "lagkage",
+        "args": {
+          "audio-mode": "base",
+          "layout-json": "/Users/bozer/Library/Application Support/videobeaux-gui/layouts/lagkage-effect-234-1796074789288.json"
+        }
+      }
+    },
+    {
+      "id": "effect-235-1796074899809",
+      "type": "effectNode",
+      "position": {
+        "x": -5131.505380694158,
+        "y": -2573.753195176899
+      },
+      "data": {
+        "program": "wipe_transitions",
+        "args": {
+          "preset": "diagtr",
+          "duration": 1.5
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "xy-edge__input-1-effect-230-1796074373704",
+      "source": "input-1",
+      "target": "effect-230-1796074373704",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    },
+    {
+      "id": "xy-edge__input-232-1796074395681-effect-235-1796074899809",
+      "source": "input-232-1796074395681",
+      "target": "effect-235-1796074899809",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    },
+    {
+      "id": "xy-edge__effect-230-1796074373704-effect-234-1796074789288",
+      "source": "effect-230-1796074373704",
+      "target": "effect-234-1796074789288",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    },
+    {
+      "id": "xy-edge__effect-234-1796074789288-effect-235-1796074899809input2",
+      "source": "effect-234-1796074789288",
+      "target": "effect-235-1796074899809",
+      "sourceHandle": null,
+      "targetHandle": "input2",
+      "type": "smoothstep"
+    },
+    {
+      "id": "xy-edge__effect-235-1796074899809-output-1",
+      "source": "effect-235-1796074899809",
+      "target": "output-1",
+      "sourceHandle": null,
+      "targetHandle": null,
+      "type": "smoothstep"
+    }
+  ]
+}
