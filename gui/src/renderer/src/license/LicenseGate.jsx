@@ -1,11 +1,8 @@
-import { createContext, useContext, useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import UpgradeScreen from '../components/UpgradeScreen'
 import { licenseScreen } from './gate'
 
-// The licence status, for anything that needs it (the trial banner). Null only while the first check is running.
-const LicenseContext = createContext(null)
-export const useLicense = () => useContext(LicenseContext)
-
+// Shows the lock screen until a licence key is entered, then the app.
 export default function LicenseGate({ children }) {
   const [status, setStatus] = useState(null)
 
@@ -19,5 +16,5 @@ export default function LicenseGate({ children }) {
   const screen = licenseScreen(status)
   if (screen === 'loading') return <div style={{ height: '100vh', background: 'var(--paper)' }} />
   if (screen === 'upgrade') return <UpgradeScreen status={status} onChange={setStatus} />
-  return <LicenseContext.Provider value={status}>{children}</LicenseContext.Provider>
+  return children
 }

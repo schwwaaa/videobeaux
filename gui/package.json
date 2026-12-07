@@ -1,6 +1,6 @@
 {
   "name": "videobeaux-gui",
-  "version": "0.12.0",
+  "version": "0.13.0",
   "description": "Visual node-based GUI for videobeaux",
   "author": "schwwaaa",
   "main": "out/main/index.js",

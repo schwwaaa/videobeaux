@@ -25,8 +25,7 @@ import Sidebar    from './components/Sidebar'
 import LogPanel   from './components/LogPanel'
 import SetupScreen from './components/SetupScreen'
 import AppearanceMenu from './components/AppearanceMenu'
-import TrialBanner from './components/TrialBanner'
-import LicenseGate, { useLicense } from './license/LicenseGate'
+import LicenseGate from './license/LicenseGate'
 import CanvasToolbar, { RunButton } from './components/CanvasToolbar'
 import BrandedTooltips from './components/BrandedTooltips'
 import { refreshArtOverrides } from './looks/output-art/art'
@@ -1032,7 +1031,6 @@ function AppInner() {
   // add a node via double-click without prop-drilling node state itself.
   const [canvasActions, setCanvasActions] = useState(null)
   const registerCanvasActions = useCallback(actions => setCanvasActions(actions), [])
-  const license = useLicense()
 
 
   // App-level shortcuts: ⌘B programs list, ⌘J console, F1 / ? help.
@@ -1087,7 +1085,6 @@ function AppInner() {
           by schwwaaa
         </span>
         <div style={{ marginLeft: 'auto', display: 'flex', alignItems: 'center', gap: 8, WebkitAppRegion: 'no-drag' }}>
-          {license?.trial && <TrialBanner daysLeft={license.trialDaysLeft} canBuy={!!license.buyUrl} />}
           <AppearanceMenu />
           <button
             onClick={() => setShowSetup(true)}

@@ -765,7 +765,7 @@ app.whenReady().then(async () => {
     return !!url
   })
 
-  // Licence: the lock and the trial countdown are local. activate() is the only call that goes online, and only when the user enters a key.
+  // Licence: the lock is local. activate() is the only call that goes online, and only when the user enters a key.
   ipcMain.handle('license:status', () => licenseStatus())
   ipcMain.handle('license:activate', (_, key) => activateLicense(String(key ?? '')))
   ipcMain.handle('license:release', () => releaseLicense())

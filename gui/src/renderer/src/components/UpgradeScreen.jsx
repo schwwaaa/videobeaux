@@ -7,7 +7,7 @@ export default function UpgradeScreen({ status, onChange }) {
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
 
-  const title = status.trialEnded ? 'Your free trial has ended' : 'Unlock videobeaux'
+  const title = 'Unlock videobeaux'
   const canEnterKey = status.configured !== false
 
   async function activate(e) {
@@ -59,8 +59,7 @@ export default function UpgradeScreen({ status, onChange }) {
         )}
 
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-          {status.buyUrl && <button type="button" style={buttonStyle} onClick={() => window.electronAPI.openExternal('buy')}>Buy a license</button>}
-          {status.trialUrl && <button type="button" style={buttonStyle} onClick={() => window.electronAPI.openExternal('trial')}>Get a free trial key</button>}
+          {status.buyUrl && <button type="button" style={buttonStyle} onClick={() => window.electronAPI.openExternal('buy')}>Buy a key</button>}
         </div>
 
         {status.supportContact && (
