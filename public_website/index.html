@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>videobeaux</title>
+    <meta name="description" content="videobeaux is a video playground: drag program modes onto a canvas, wire them together, press Run. 155 program modes for beginners and power users.">
+    <meta name="theme-color" content="#a8ad23">
+    <meta property="og:title" content="videobeaux">
+    <meta property="og:description" content="Drag program modes onto a canvas, wire them together, press Run.">
+    <meta property="og:image" content="https://videobeaux.online/site/shots/canvas.webp">
+    <link href="site/assets/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png">
+    <link href="site/assets/favicon-32x32.png" rel="apple-touch-icon" sizes="180x180">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bungee&family=IBM+Plex+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site/site.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <nav class="site-nav" aria-label="Primary">
+        <div class="shell nav-inner">
+            <a class="brand" href="#top" aria-label="videobeaux home">
+                <img src="site/assets/tv-icon.png" alt="" width="34" height="34"> videobeaux
+            </a>
+            <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            <div class="nav-links" id="nav-links" data-open="false">
+                <a href="#preview">Preview</a>
+                <a href="#examples">Examples</a>
+                <a href="manual.html">Manual</a>
+                <a href="#contact">Contact</a>
+                <a class="nav-cta" href="https://schwwaaa.net/shop/videobeaux" target="_blank" rel="noopener">Try it now</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main">
+
+        <!-- HERO -->
+        <header class="hero" id="top">
+            <span class="deco d-dots" aria-hidden="true"></span>
+            <div class="shell hero-grid">
+                <div class="hero-copy">
+                    <p class="sticker">It's your best friend</p>
+                    <h1>Patch video. <span class="punch">Watch it change.</span></h1>
+                    <p class="lede">Drag program modes onto a canvas. Connect them. Press Run. 155 to choose from, no timeline, no terminal.</p>
+                    <div class="button-row">
+                        <a class="button b-yellow" href="https://schwwaaa.net/shop/videobeaux" target="_blank" rel="noopener">Try it now</a>
+                    </div>
+                    <p class="fine">macOS ARM64 &amp; Windows<br>Runs on your computer, locally and offline</p>
+                </div>
+                <figure class="hero-art">
+                    <span class="deco d-block" aria-hidden="true"></span>
+                    <span class="deco d-circle" aria-hidden="true"></span>
+                    <span class="deco d-zig" aria-hidden="true"></span>
+                    <img class="window" src="site/shots/canvas.webp" width="2200" height="1222" alt="The videobeaux canvas: an input video wired through Slit-Scan, Tunnel and CRT Monitor to an output, with a green Done badge in the console bar.">
+                    <img class="mascot" src="site/assets/tv-full.webp" width="170" height="216" alt="" aria-hidden="true">
+                </figure>
+            </div>
+        </header>
+
+        <!-- PREVIEW -->
+        <section class="section s-lime" id="preview" aria-labelledby="preview-h">
+            <div class="shell">
+                <div class="heading">
+                    <p class="sticker s-cyan">Preview</p>
+                    <h2 id="preview-h">Before. After.</h2>
+                    <p>Drag the line. Pick an example.</p>
+                </div>
+
+                <div class="player-layout">
+                    <div class="player-col">
+                        <div class="crt">
+                            <div class="stage" id="stage">
+                                <video id="v-orig" muted playsinline loop preload="metadata" poster="site/previews/original.jpg" src="site/previews/original.mp4"></video>
+                                <video id="v-fx" muted playsinline loop preload="metadata"></video>
+                                <span class="tag tag-l">Original</span>
+                                <span class="tag tag-r">Processed</span>
+                                <div class="divider" aria-hidden="true"><span>⇄</span></div>
+                                <input id="reveal" type="range" min="0" max="100" value="50" aria-label="Compare: slide to reveal more of the original (left) or the processed video (right)">
+                            </div>
+                        </div>
+                        <div class="controls">
+                            <button class="mini" id="play" type="button" aria-label="Play">▶</button>
+                            <input id="seek" type="range" min="0" max="1" step="0.01" value="0" aria-label="Playback position">
+                            <output id="time">0:00 / 0:08</output>
+                        </div>
+                        <ol class="chain" id="chain" aria-label="Program modes used in this example"></ol>
+                    </div>
+
+                    <div class="patch-col">
+                        <p class="patch-label">Featured</p>
+                        <div class="patches" id="patches" role="tablist" aria-label="Choose a featured example"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOR EVERYONE -->
+        <section class="section" id="everyone" aria-labelledby="everyone-h">
+            <div class="shell">
+                <div class="heading">
+                    <p class="sticker s-coral">For everyone</p>
+                    <h2 id="everyone-h">Start simple. Go deep.</h2>
+                    <p>A playground on day one. A production tool when you need one.</p>
+                </div>
+                <div class="steps">
+                    <article class="step" style="--c:var(--yellow)">
+                        <span class="n">1</span>
+                        <img src="site/shots/step1.webp" width="1400" height="778" loading="lazy" alt="The Input Video node on the canvas with a file chosen, next to the program list.">
+                        <h3>Add a video</h3>
+                        <p>Drop a clip on the canvas or hit <b>+ Input video</b>.</p>
+                    </article>
+                    <article class="step" style="--c:var(--cyan)">
+                        <span class="n">2</span>
+                        <img src="site/shots/step2.webp" width="1400" height="778" loading="lazy" alt="Searching the program list for “crt” and a chain of program modes already connected.">
+                        <h3>Wire Program Modes</h3>
+                        <p>Search, double-click to add, connect two dots. Presets fill in good settings.</p>
+                    </article>
+                    <article class="step" style="--c:var(--coral)">
+                        <span class="n">3</span>
+                        <img src="site/shots/step3.webp" width="1400" height="778" loading="lazy" alt="A running pipeline: step 3 of 3 at 67 percent in the console bar, with a Cancel button.">
+                        <h3>Press Run</h3>
+                        <p>Progress per step. A green ✓ tells you it worked, even with the console folded.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- EXAMPLE LIBRARY -->
+        <section class="section s-cyan" id="examples" aria-labelledby="lib-h">
+            <div class="shell">
+                <div class="heading">
+                    <p class="sticker s-yellow">Examples</p>
+                    <h2 id="lib-h">Example library.</h2>
+                    <p>From glitch art to slow-mo, colour fixes, cut-outs and captions. Every card is a real run of the app on the same clip. Press play on any of them.</p>
+                </div>
+
+                <div class="band">
+                    <h3 class="band-title">Chain program modes</h3>
+                    <p class="band-lede">Each one feeds the next. Stack as many as you like. This is where it gets powerful.</p>
+                    <ul class="chains" id="chains"></ul>
+                </div>
+
+                <div class="band">
+                    <h3 class="band-title">Single program modes</h3>
+                    <div class="filters" id="filters" role="group" aria-label="Filter examples by category"></div>
+                    <ul class="library collapsed" id="library"></ul>
+                    <button type="button" class="more" id="more" hidden></button>
+                </div>
+                <noscript><p>The example library needs JavaScript.</p></noscript>
+                <div class="button-row lib-foot">
+                    <a class="button b-yellow" href="manual.html">Every program mode, in the manual</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT — see CONTACT_FORM at the top of site/site.js (not connected yet) -->
+        <section class="section s-yellow" id="contact" aria-labelledby="contact-h">
+            <div class="shell stay">
+                <div>
+                    <h2 id="contact-h">Get in touch.</h2>
+                    <p>Questions, ideas or just want to say hi? Send us a message and we'll get back to you.</p>
+                </div>
+                <form class="signup" id="contact-form" method="post" novalidate>
+                    <fieldset>
+                        <legend>What's this about?</legend>
+                        <div class="pills">
+                            <label class="pill"><input type="radio" name="topic" value="Question" checked><span>Question</span></label>
+                            <label class="pill"><input type="radio" name="topic" value="Bug"><span>Bug</span></label>
+                            <label class="pill"><input type="radio" name="topic" value="Feature Request"><span>Feature Request</span></label>
+                            <label class="pill"><input type="radio" name="topic" value="Idea"><span>Idea</span></label>
+                        </div>
+                    </fieldset>
+                    <label class="field"><span>Name</span>
+                        <input type="text" name="name" autocomplete="name" maxlength="200">
+                    </label>
+                    <label class="field"><span>Email</span>
+                        <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+                    </label>
+                    <label class="field"><span>Message</span>
+                        <textarea name="message" rows="5" maxlength="4000" required></textarea>
+                    </label>
+                    <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    <div class="signup-captcha" id="contact-captcha" hidden></div>
+                    <button class="button b-ink" type="submit" id="contact-btn">Send message</button>
+                    <p class="signup-status" id="contact-status" role="status" aria-live="polite"></p>
+                    <p class="fine-print">No spam. We only use your email to reply to you.</p>
+                    <div class="signup-thanks" id="contact-thanks" tabindex="-1" hidden>
+                        <h3>Thank you!</h3>
+                        <p>Thanks for getting in touch about <b>videobeaux</b>. We will get back to you soon!</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="shell foot">
+            <a class="schwwaaa" href="https://linktr.ee/schwwaaa" target="_blank" rel="noopener"><img src="site/assets/schwwaaa-logo.webp" width="260" height="68" alt="schwwaaa"></a>
+            <div class="links">
+                <a href="manual.html">Manual</a>
+                <a href="https://github.com/schwwaaa/videobeaux" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://schwwaaa.net" target="_blank" rel="noopener">schwwaaa.net</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="site/site.js"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "05e83c379cc7491ead1bd7c7ef4179e5"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+
+</html>
