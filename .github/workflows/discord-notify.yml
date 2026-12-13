@@ -12,36 +12,24 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Get last commit info
-        id: last_commit
-        run: |
-          echo "message=$(echo '${{ github.event.head_commit.message }}' | sed 's/"/'\''/g')" >> $GITHUB_OUTPUT
-
       - name: Send notification to Discord
+        # Values come in as environment variables, not pasted into the script, so quotes, apostrophes or
+        # $(...) in a commit message can't break the step or run as commands. jq builds the JSON safely.
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          REPO: ${{ github.repository }}
+          PUSHER: ${{ github.actor }}
+          BRANCH: ${{ github.ref_name }}
+          COMMIT_URL: ${{ github.event.head_commit.url }}
+          COMMIT_MSG: ${{ github.event.head_commit.message }}
         run: |
-          repo="${{ github.repository }}"
-          pusher="${{ github.actor }}"
-          branch="${{ github.ref_name }}"
-          commit_url="${{ github.event.head_commit.url }}"
-          commit_msg="${{ steps.last_commit.outputs.message }}"
+          payload=$(jq -n \
+            --arg repo "$REPO" --arg branch "$BRANCH" --arg pusher "$PUSHER" \
+            --arg url "$COMMIT_URL" --arg msg "${COMMIT_MSG:0:4000}" \
+            '{content: "**\($repo)** updated on branch **\($branch)** by **\($pusher)**",
+              embeds: [{title: "UPDATE!", description: $msg, url: $url}]}')
 
-          payload=$(cat <<EOF
-          {
-            "content": "**${repo}** updated on branch **${branch}** by **${pusher}**",
-            "embeds": [
-              {
-                "title": "UPDATE!",
-                "description": "${commit_msg}",
-                "url": "${commit_url}"
-              }
-            ]
-          }
-          EOF
-          )
-
-          curl -X POST \
+          curl -sS -X POST \
             -H "Content-Type: application/json" \
             -d "$payload" \
             "$DISCORD_WEBHOOK"
