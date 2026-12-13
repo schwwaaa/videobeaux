@@ -257,7 +257,7 @@ async function main() {
   console.log('\n[2/4] Python interpreter + packages (the slow part)')
   rmrf(RESOURCES)
   mkdirSync(RESOURCES, { recursive: true })
-  await stagePython()
+  const pythonBin = await stagePython()
 
   console.log('\n[3/4] copying ffmpeg into gui/resources/ffmpeg')
   placeFfmpeg(ff.dir)
@@ -266,11 +266,17 @@ async function main() {
   console.log('\n[4/4] videobeaux package + tools')
   stageVideobeaux()
 
+  // Third-party notices, generated from the packages actually installed in the bundled Python above
+  // (plus gui/node_modules, FFmpeg, fonts and models). Shipped as THIRD_PARTY_NOTICES.txt in the app's resources.
+  console.log('\nWriting THIRD_PARTY_NOTICES.txt')
+  run(pythonBin, [join(REPO_ROOT, 'tools', 'build_third_party_notices.py'), '--out', join(RESOURCES, 'THIRD_PARTY_NOTICES.txt')])
+
   console.log('\n✓ gui/resources/ staged:')
   console.log(`  ${join(RESOURCES, 'python')}`)
   console.log(`  ${join(RESOURCES, 'ffmpeg')}`)
   console.log(`  ${join(RESOURCES, 'videobeaux')}`)
   console.log(`  ${join(RESOURCES, 'gui', 'discover_programs.py')}`)
+  console.log(`  ${join(RESOURCES, 'THIRD_PARTY_NOTICES.txt')}`)
 }
 
 main().catch(err => {
