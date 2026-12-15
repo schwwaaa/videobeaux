@@ -40,7 +40,7 @@ uses it; only this folder does. **Always run it from `tools/signup-worker/`** (t
 ## Set it up (about 10 minutes)
 
 1. Create a free account at https://dash.cloudflare.com (no domain needed).
-2. **Turnstile:** Dashboard → *Turnstile* → *Add widget*. Hostnames: `videobeaux.online` (add `localhost` while testing). Mode: *Managed*.
+2. **Turnstile:** Dashboard → *Turnstile* → *Add widget*. **Domains**: `videobeaux.online` (add `localhost` while testing). Mode: *Managed*.
    Note the **site key** (public, starts `0x4AAAA…`) and the **secret key** (private, a different, longer value). One widget serves both forms.
 3. Deploy the Worker, from this folder:
    ```bash
